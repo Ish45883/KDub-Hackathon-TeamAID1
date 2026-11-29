@@ -1,0 +1,36 @@
+{
+  "household_label": "Sample household (fictional)",
+  "is_sample": true,
+  "records": [
+    {
+      "id": "sample-bacteria",
+      "household_id": "sample-household",
+      "test_type": "bacteria",
+      "status": "recorded",
+      "sample_date": "2026-08-20",
+      "result_text": "Total coliform: 0 per 100 mL; E. coli: 0 per 100 mL",
+      "source": "PHO online portal",
+      "is_sample": true
+    },
+    {
+      "id": "sample-nitrate",
+      "household_id": "sample-household",
+      "test_type": "nitrate",
+      "status": "no_result_recorded",
+      "sample_date": null,
+      "result_text": null,
+      "source": null,
+      "is_sample": true
+    },
+    {
+      "id": "sample-fluoride",
+      "household_id": "sample-household",
+      "test_type": "fluoride",
+      "status": "no_result_recorded",
+      "sample_date": null,
+      "result_text": null,
+      "source": null,
+      "is_sample": true
+    }
+  ]
+}
