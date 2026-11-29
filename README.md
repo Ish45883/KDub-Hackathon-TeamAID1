@@ -16,9 +16,7 @@ Items marked **TODO** must be completed by the team before submission. Do not le
 | What | Link |
 |---|---|
 | Mobile app (live) | https://clear-well-track.base44.app/ |
-| Website (live) | TODO: add your Vercel URL |
-| Code | This repository, version/commit: TODO |
-| Demo video / text fallback | TODO |
+| Website (live) | https://clearwell-virid.vercel.app/ |
 
 **How to open the app:** open the link on any phone browser. To install it, use *Add to Home Screen*. No login is needed. Tested devices and browsers: TODO (list the phone and browser you actually tested).
 
