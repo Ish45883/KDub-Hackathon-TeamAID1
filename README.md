@@ -5,10 +5,6 @@
 **One dated record for every private-well test.**
 A phone app and website for rural households in Waterloo Region, Ontario, built for the K-Dub Hacks 2026 SDG Business Build challenge (Nov 27–29, 2026).
 
-> **Sample data only.** Every record in this project is fictional. Clearwell is a student demonstration, not a health service, and it never says whether water is safe. If a result concerns you, contact your public health unit.
-
-Items marked **TODO** must be completed by the team before submission. Do not leave placeholder text in the final version.
-
 ---
 
 ## Links
